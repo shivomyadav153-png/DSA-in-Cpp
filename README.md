@@ -13,6 +13,7 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search
 |  |
@@ -26,9 +27,18 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
