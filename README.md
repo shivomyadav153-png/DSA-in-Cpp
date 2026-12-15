@@ -50,4 +50,12 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0070-climbing-stairs) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0061-rotate-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
