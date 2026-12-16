@@ -15,6 +15,7 @@ Author- Shivom yadav
 | [0240-search-a-2d-matrix-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -34,6 +35,7 @@ Author- Shivom yadav
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0070-climbing-stairs) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Depth-First Search
 |  |
 | ------- |
