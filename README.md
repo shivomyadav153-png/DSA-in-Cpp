@@ -16,6 +16,7 @@ Author- Shivom yadav
 | [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -60,4 +61,8 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0061-rotate-list) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
