@@ -10,6 +10,7 @@ Author- Shivom yadav
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -86,4 +87,20 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2104-sum-of-subarray-ranges) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
