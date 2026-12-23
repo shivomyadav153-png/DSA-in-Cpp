@@ -10,6 +10,7 @@ Author- Shivom yadav
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
@@ -41,6 +42,7 @@ Author- Shivom yadav
 | [0070-climbing-stairs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0070-climbing-stairs) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Depth-First Search
@@ -90,6 +92,7 @@ Author- Shivom yadav
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
