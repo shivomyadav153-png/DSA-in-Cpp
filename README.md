@@ -15,6 +15,7 @@ Author- Shivom yadav
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -40,6 +41,7 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2262-total-appeal-of-a-string) |
