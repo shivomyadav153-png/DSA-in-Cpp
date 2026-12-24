@@ -57,6 +57,7 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0319-bulb-switcher) |
 ## Memoization
 |  |
 | ------- |
@@ -106,4 +107,8 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
