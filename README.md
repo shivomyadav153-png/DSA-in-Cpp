@@ -15,6 +15,7 @@ Author- Shivom yadav
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
@@ -75,6 +76,7 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 ## Enumeration
 |  |
 | ------- |
@@ -107,6 +109,7 @@ Author- Shivom yadav
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
