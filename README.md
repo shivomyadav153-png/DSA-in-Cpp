@@ -50,16 +50,19 @@ Author- Shivom yadav
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/1992-find-all-groups-of-farmland) |
 ## Math
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0672-bulb-switcher-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -113,4 +116,8 @@ Author- Shivom yadav
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
