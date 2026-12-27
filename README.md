@@ -16,6 +16,7 @@ Author- Shivom yadav
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0001-two-sum) |
 | [0088-merge-sorted-array](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0240-search-a-2d-matrix-ii) |
@@ -103,6 +104,7 @@ Author- Shivom yadav
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/0001-two-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/shivomyadav153-png/DSA-in-Cpp/tree/master/3842-toggle-light-bulbs) |
